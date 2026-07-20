@@ -1,0 +1,39 @@
+body {
+  background-color: rgb(33, 32, 36);
+  height: 100vh;
+  font-family: sans-serif;
+}
+.container {
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  margin: 0;
+}
+.texto {
+  color: black;
+}
+.sessao {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  width: 350px;
+  border-width: 20px;
+  border-radius: 10px;
+  margin: 0;
+}
+.botao-descobrir {
+  margin-top: 13px;
+  border-radius: 4px;
+}
+.resultado {
+  margin-top: 30px;
+  width: auto;
+  padding: 10px;
+  background-color: #16631a;
+  border-radius: 5px;
+  border: 20px;
+}
